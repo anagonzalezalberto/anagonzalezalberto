@@ -2,9 +2,7 @@
 
 # Hi, I'm Ana 👋
 
-I'm a **Senior Product Manager** passionate about the intersection of business, technology and innovation.
-
-I believe great products happen when **business understanding, technology and people come together.**
+I work as a **Senior Product Manager** and I believe great products happen when **business understanding, technology and people come together.**
 
 My experience and interests revolve around
 
